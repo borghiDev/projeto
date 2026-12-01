@@ -1,0 +1,62 @@
+ @import url('https://fonts.googleapis.com/css2?family=Alata&family=Black+Ops+One&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100px;
+
+    background-color: #2b0307;
+    font-family:   "Alata", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem; 
+    color: #ffffff;
+
+font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+ padding: 0px 20px 20px 20px;
+
+}
+main{
+     display: flex;
+    align-items: center;
+    flex-direction: column;
+        background-color: #51080d;
+        width: 80%;
+        height: 80%;
+
+
+}
+.container{
+    display: flex;
+    justify-content: center;
+    
+    width: 80%;
+    padding: 2rem 2rem 2rem 2rem;
+    background-color: #19171b;
+
+    border-radius: 10px;
+    
+}
+#area-text{
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    border-color: #51080d;
+}
+#btn-add{
+    padding: 10px;
+    border-radius: 10px;
+}
